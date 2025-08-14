@@ -1,0 +1,89 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+#Log{
+
+    display: flex;
+    height: 100vb;
+}
+
+#Half{
+    align-content: center;
+    text-align: center;
+    margin-left: 0%;
+    width: 60%;
+}
+
+#Half h1{
+    font-size: 3rem;
+}
+
+#forms{
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25%;
+    box-shadow: 10%;
+    width: 55%;
+}
+
+input{
+    width: 55%;
+    align-content: center;
+    margin-top: 1.5%;
+    justify-content: center;
+    padding: 10px;
+    margin-bottom: 5px;
+    border: none;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid #080707;
+    color: black;
+    font-size: 13px;
+}
+
+#Sub{
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: purple;
+    color: #fff;
+    height: 30px;
+    width: 20%;
+    border: #080707;
+    border-radius: 50px;
+    margin-top: 1.5%;
+}
+
+#Other{
+    color: aliceblue;
+    align-content: center;
+    text-align: center;
+    margin-right: 0%;
+    width: 40%;
+    background-color:purple;
+}
+
+#sub{
+    text-decoration: none;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    color: black;
+    height: 30px;
+    width: 20%;
+    border: #080707;
+    border-radius: 50px;
+    margin-top: 1.5%;
+}
+
+a{
+    text-decoration: none;
+    color: plum;
+}
